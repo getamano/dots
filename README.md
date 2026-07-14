@@ -13,7 +13,7 @@ A modern, GPU-accelerated terminal emulator configured for performance and clean
 * **Window**: Opacity set to `0.8` with standard resize borders and disabled tab bar.
 
 ### 2. 🗂️ tmux (`.tmux.conf`)
-Terminal multiplexer configured with a robust layout, vim-like navigation, and automatic session persistence.
+Terminal multiplexer configured with a robust layout, vim-like navigation, and automatic session persistence. For a comprehensive quick reference on sessions, windows, and panes, check out the [tmux cheat sheet](tmux.md).
 * **Prefix Key**: Rebound to `Ctrl-q` (replaces default `Ctrl-b`).
 * **Splits**: Rebound to `|` for horizontal splits and `-` for vertical splits.
 * **Navigation**: Integrated with `christoomey/vim-tmux-navigator` for seamless movement between vim buffers and tmux panes.
